@@ -22,6 +22,7 @@ Set up the proxy enverioment variables before install.
 
 1. Create a folder named "mysql" and add 777 permissions.
 
+![](https://github.com/lenemapse/SQL_5.7.29_installationguide/blob/main/image_1.PNG-mh%20(1).png)
 
 
 
