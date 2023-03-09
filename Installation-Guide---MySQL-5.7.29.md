@@ -12,7 +12,7 @@ _**As part of the prerequisites of the Cloudera Distribution Hadoop project is n
 6. Creation of the Databases and users for Cloudera.
 7. Validation of the databases and users created.
 
-## Installation of MySQL in the Edge Nodes (2 servers).
+## Installation of MySQL in the Edge Nodes.
 
 **Prerequisities:**
 
