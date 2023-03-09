@@ -7,7 +7,7 @@ _**As part of the prerequisites of the Cloudera Distribution Hadoop project is n
 1. Installation of MySQL in the Edge Nodes (2 servers).
 2. Modify and setup the parameters in the database ( update my.cnf file).
 3. Configuring High Availability (HA) on the seconday node. 
-4. Creationg of the master users.
+4. Creation of the master users.
 5. Run (slave) in the secondary node.
 6. Creation of the Databases and users for Cloudera.
 7. Validation of the databases and users created.
@@ -20,9 +20,14 @@ The installation needs a user with root permissions.
 
 Set up the proxy enverioment variables before install.
 
-1. Create a folder named "mysql" and add 777 permissions.
+1. Create a folder   named "mysql" and add 777 permissions.
 
-![](https://github.com/lenemapse/SQL_5.7.29_installationguide/blob/main/image_1.PNG-mh%20(1).png)
+`mkdir /home/user/mysql` 
 
+`chmod 777 /home/user/mysql` 
+
+2. Download the rpm packages (mysql-5.7.29-1.el7.x86_64.rpm-bundle.tar)
+
+`wget https://dev.mysql.com/get/Downloads/MySQL-5.7/mysql-5.7.29-1.el7.x86_64.rpm-bundle.tar` 
 
 
