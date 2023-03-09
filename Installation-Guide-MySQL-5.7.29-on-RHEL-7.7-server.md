@@ -1,6 +1,6 @@
 _**As part of the prerequisites of the Cloudera Distribution Hadoop project is necessary to install MySQL version 5.7.29. and setup High Availabily (HA) on the databases servers.**_
 
-**The below document describe step by step how to install MySQL 5.7.29**
+**The below document describes step by step how to install MySQL 5.7.29**
 
 ### General Steps:
 
@@ -16,16 +16,16 @@ _**As part of the prerequisites of the Cloudera Distribution Hadoop project is n
 
 **Prerequisities:**
 
-- The installation needs a user with root permissions.
-- Set up the proxy enverioment variables before install.
+- [x] The installation requires a user with root permissions.
+- [x] Set up the proxy environment variables before install.
 
 1. Create a folder to store the mysql rpm packages.
 
-  - Execute the below comand to create the folder
+Execute the below comand to create the folder
 
 `mkdir /home/user/mysql` 
 
-  - Add 777 permisions to the folder created
+Add 777 permisions to the folder created
 
 `chmod 777 /home/user/mysql` 
 
