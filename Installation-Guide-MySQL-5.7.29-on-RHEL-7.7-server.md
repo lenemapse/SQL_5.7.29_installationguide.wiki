@@ -1,6 +1,6 @@
 _**As part of the prerequisites of the Cloudera Distribution Hadoop project is necessary to install MySQL version 5.7.29. and setup High Availabily (HA) on the databases servers.**_
 
-**The below document describes step by step how to install MySQL 5.7.29**
+**The below document describes step by step how to install MySQL 5.7.29 on a RHEL 7.6 server**
 
 ### General Steps:
 
